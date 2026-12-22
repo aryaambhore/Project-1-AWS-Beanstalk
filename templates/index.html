@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AWS Elastic Beanstalk Project</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to Our Flask Application!</h1>
+
+        <p>
+            This is our AWS Elastic Beanstalk project.
+        </p>
+
+        <p>
+            We are building a Python Flask application
+            that will be deployed on Amazon Web Services.
+        </p>
+
+        <h2>Project Technologies</h2>
+
+        <ul>
+            <li>Python</li>
+            <li>Flask</li>
+            <li>AWS Elastic Beanstalk</li>
+            <li>Amazon RDS</li>
+            <li>Amazon EC2</li>
+        </ul>
+
+        <h2>Database Connection Status</h2>
+
+        <p>
+            <strong>{{ db_status }}</strong>
+        </p>
+
+    </div>
+
+</body>
+</html>
