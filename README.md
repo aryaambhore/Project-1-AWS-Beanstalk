@@ -78,6 +78,11 @@ The Flask application received its database connection settings through environm
 - `DB_PASSWORD`
 
 I kept the database password out of the application source code.
+### RDS Configuration Note
+
+The Amazon RDS MySQL database was created separately through the AWS RDS console instead of during Elastic Beanstalk environment creation.
+
+The database was configured within the same VPC, and connectivity from the Flask application and separate EC2 instance was successfully tested.
 
 ## 🔐 Step 4: Configure Security Groups
 
